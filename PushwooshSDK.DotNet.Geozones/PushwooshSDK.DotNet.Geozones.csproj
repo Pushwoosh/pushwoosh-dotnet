@@ -2,11 +2,11 @@
 
 	<PropertyGroup>
 		<TargetFrameworks>net8.0;net8.0-android;net8.0-ios</TargetFrameworks>
-		<UseMaui>true</UseMaui>
-		<SingleProject>true</SingleProject>
+		<!-- net8 on an 8.x SDK, net10 on a 10.x one: see PushwooshSDK.DotNet.csproj -->
+		<TargetFrameworks Condition="$([MSBuild]::VersionGreaterThanOrEquals('$(NETCoreSdkVersion)', '10.0'))">net10.0;net10.0-android;net10.0-ios</TargetFrameworks>
 		<ImplicitUsings>enable</ImplicitUsings>
 
-		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">11.0</SupportedOSPlatformVersion>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">15.0</SupportedOSPlatformVersion>
 		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">23.0</SupportedOSPlatformVersion>
 
 		<AssemblyName>PushwooshSDK.DotNet.Geozones</AssemblyName>
@@ -19,12 +19,20 @@
 	<PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net8.0-ios|AnyCPU'">
 	  <CreatePackage>false</CreatePackage>
 	</PropertyGroup>
+	<!-- Not a MAUI project, and UseMaui must not come back: nothing here uses MAUI, but on a
+	     10.x SDK its source generators stamp a reference to Microsoft.Maui.Controls into the
+	     assembly, which the nuspec does not declare. The one thing it did provide is the
+	     Platforms/ folder convention, spelled out here. -->
+	<ItemGroup>
+	  <Compile Remove="Platforms\Android\**" Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) != 'android'" />
+	  <Compile Remove="Platforms\iOS\**" Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) != 'ios'" />
+	</ItemGroup>
 	<ItemGroup>
 	  <ProjectReference Include="..\PushwooshSDK.DotNet.Geozones.Android.Bindings\PushwooshSDK.DotNet.Geozones.Android.Bindings.csproj" Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'" />
 	  <ProjectReference Include="..\PushwooshSDK.DotNet.Geozones.iOS.Bindings\PushwooshSDK.DotNet.Geozones.iOS.Bindings.csproj" Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'" />
 	</ItemGroup>
 
-	<ItemGroup Condition="'$(TargetFramework)' == 'net8.0-android'">
+	<ItemGroup Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">
 	  <PackageReference Include="Xamarin.GooglePlayServices.Location" Version="121.0.1.4" />
 	</ItemGroup>
 </Project>

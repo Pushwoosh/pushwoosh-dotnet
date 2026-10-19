@@ -4,105 +4,77 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>Headers/PWAppDelegate.h</key>
-		<data>
-		1g3xq6lb5TMtqeeFfUzkST/ump4=
-		</data>
-		<key>Headers/PWGDPRManager.h</key>
-		<data>
-		FGIhL/tlQxgGZGiqgoKpxbMfKF4=
-		</data>
-		<key>Headers/PWInAppManager.h</key>
-		<data>
-		G/ykt8oTaVVi5DJ/YP9jCXkIiXM=
-		</data>
 		<key>Headers/PWInbox.h</key>
 		<data>
-		xEPQw/mGxsU0wwUjqZiAJREF7VA=
-		</data>
-		<key>Headers/PWInlineInAppView.h</key>
-		<data>
-		ZMDuC0VpJfyCvg9jm9+Xu53pSQg=
-		</data>
-		<key>Headers/PWLog.h</key>
-		<data>
-		Fz2O5qQ65y+oQYLvXs3uXq+G6p4=
+		wBSRzNx0W3EKiFZoGVsP9Vsrgms=
 		</data>
 		<key>Headers/PWMessaging.h</key>
 		<data>
-		4ccvYQcCL32CEwIKC/2an7fzv3o=
-		</data>
-		<key>Headers/PWModalWindowConfiguration.h</key>
-		<data>
-		YPLjXTKKbWqdTCeYNpywp7pghXE=
+		IAAhkEAJJpPjyMj6sQHm4b5PYow=
 		</data>
 		<key>Headers/PWNotificationExtensionManager.h</key>
 		<data>
-		Ek2HCa0O1kWvXD6Ubv74T0jrVyQ=
-		</data>
-		<key>Headers/PWRichMediaManager.h</key>
-		<data>
-		/l36nOtl4pEVOomaR7Q5CJz8SBg=
-		</data>
-		<key>Headers/PWRichMediaStyle.h</key>
-		<data>
-		uLLfbpa8c2vv62PT0izeXBv5z5o=
+		iiaAxfqo9ykUv7EGfKWThOsMrLo=
 		</data>
 		<key>Headers/PushNotificationManager.h</key>
 		<data>
-		rrta+cKAy++lbuc/rw66Xd6g9Pk=
+		GhhlI1J0iSGjMHMBKRdOMQjvkv0=
 		</data>
 		<key>Headers/PushwooshFramework-Swift.h</key>
 		<data>
-		GKK1p+6mQRfvApJ3RDY2uLwXs6Y=
+		u+ftWtYfw0H4/zJjgd7WXFcJp/8=
 		</data>
 		<key>Headers/PushwooshFramework.h</key>
 		<data>
-		Va+9/lCFYJXErc+viPEz3/0pU34=
+		x1KuDe7EPdLyf1DoyFUWMUwSbSE=
+		</data>
+		<key>Headers/PushwooshNotificationServiceExtension.h</key>
+		<data>
+		kfA/rmcs71GN1+iJ0ur0ttB2meY=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		QnPzLvzhjxwsjMJZxk0nhCW6ahU=
+		M0mnLxXU8H27ZXgQz61wlx/Y468=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		brlFW8Mj0tGRFJZxNeTdOP5B4AA=
+		tZhPfdIKPhp0OWAwR3QpFIqaeyM=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		2T1Fv477qIBk3sbGAmXsjSFgp30=
+		5Hzq8/dgPsDggswNuWs30NYm1+g=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		PUJqEEz7iKWm9s0TuLiPPdyViX0=
+		nqGzlegQ76xDMjAgOmOcyjdRgOE=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		2T1Fv477qIBk3sbGAmXsjSFgp30=
+		5Hzq8/dgPsDggswNuWs30NYm1+g=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		U4Lm75yYaziAUka7CJzG2inqgFg=
+		DIfWKulhtRvD2fL8V6zJl1DfybI=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		brlFW8Mj0tGRFJZxNeTdOP5B4AA=
+		tZhPfdIKPhp0OWAwR3QpFIqaeyM=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		6ccawhEnPENOB9sdAk/lEnW2+jY=
+		ReZoJd8CXM0pOQvsAxDGfpgva20=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		OW5JbWMQz+cBY2DCC9o3c+uABRI=
+		pQtMDxqK2e/Agv7F6akkWnyCaWU=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		6ccawhEnPENOB9sdAk/lEnW2+jY=
+		ReZoJd8CXM0pOQvsAxDGfpgva20=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		x8rPlqNeUIhaeyFNtN5jFQ0PgXA=
+		tK4BywcAdoTrzRDdh7U4XX4oj3U=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -115,172 +87,123 @@
 	</dict>
 	<key>files2</key>
 	<dict>
-		<key>Headers/PWAppDelegate.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			vdeH38Q+lebfWTX3oBoExQZ69EzYsabR34wADxEEI5c=
-			</data>
-		</dict>
-		<key>Headers/PWGDPRManager.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			8pdyaO5tsekBkzkIKPUXRQZx9sCeYloPM5WyQXy9BS0=
-			</data>
-		</dict>
-		<key>Headers/PWInAppManager.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			dxyXheFyIE3yWUatZY5jFsnblAbTjtvLf9Ldbeq5gMc=
-			</data>
-		</dict>
 		<key>Headers/PWInbox.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hYLqgFDrKIfK/Tf2yewWcL1ZE/uIUmordc8Pgx0XkpU=
-			</data>
-		</dict>
-		<key>Headers/PWInlineInAppView.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			/dOzaP2mQCBmfzKE+Hne/6juAnkCwqCxry8i1u8AX0Q=
-			</data>
-		</dict>
-		<key>Headers/PWLog.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			VY8AgDo4CPWh3c8O/Ku08AIhJn6A2hUly8hsZLfO2Nc=
+			UtXrUeuEKY4oCn1rgnLFNBjofPt0qRx2MVk9YR3HsEg=
 			</data>
 		</dict>
 		<key>Headers/PWMessaging.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LHkBVEb54pMFHq3c+MAES2IjnJNNBSBsKaX1JGrmbdc=
-			</data>
-		</dict>
-		<key>Headers/PWModalWindowConfiguration.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			u6/EIQ309Y8Z9U67vOCLwcAn/y1fbEpAKCkYAhLqoEI=
+			/TVgYJXVxoCJGt/7B0TKg0aqnInxr8ubwLw7uX8+6iM=
 			</data>
 		</dict>
 		<key>Headers/PWNotificationExtensionManager.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kfuBSKJKkjryuhoVcuA+6R+mXe25Jqj6/VWlohrLQrI=
-			</data>
-		</dict>
-		<key>Headers/PWRichMediaManager.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			t81VnwLZuNpzC8YPUwualtkO6UQNy6qBsn8l9uSyht4=
-			</data>
-		</dict>
-		<key>Headers/PWRichMediaStyle.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			6nEwAHXgQjb0hMlphuOnF6ofFVCdCVuZv2a8/JmmMPI=
+			9C7igdUIAvjvzXJ77MRxhENq7hdR+V6oA1+bCUtA6+8=
 			</data>
 		</dict>
 		<key>Headers/PushNotificationManager.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zN0B4By0LQLVuiy9Z3yz0atf38aYxAdIVqmKWFktOrc=
+			zShtf92vPxfcK5fLFNyQfaPe7Usid7PGLYGvIVz+rts=
 			</data>
 		</dict>
 		<key>Headers/PushwooshFramework-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fPChw0LXyH3w9Rj6yFfghcVWEgTKWYYzefqZWZ3Wbk0=
+			ARG5SrE6M6hmLFRMmPX3MTqnlFFpMEMK0y5ZyXirmG0=
 			</data>
 		</dict>
 		<key>Headers/PushwooshFramework.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UEAnEqdeVRG1AR0uMO+fX3qWBifmw1G8tEby86rFEPU=
+			7eIhwEzKDFrbE0DJhMQl+2+7OyxPE3F578CjlB7/a7c=
+			</data>
+		</dict>
+		<key>Headers/PushwooshNotificationServiceExtension.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			mv1fy9G+ad4Vi7bi38Adm8iTvOKxrVW7xZVl7cqW33M=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			R3n5Uczg3dnPVWkCnVqotKwDKEc5bYRbBNODQNirx34=
+			PnbopCrtWzLuNz+3R0Xi1DQH+xLEDJQ9n+MKo254zPo=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6cMY2Q08ULDpte7UZsp68y7h+1pBYLTyjz+kMpUPxfc=
+			JuN/LRq0a9yOWPOg5AVV881wYLm5nr3XSjop/iWH3AE=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9ereLDK1SD3S5q4+cwfB48LzKyyWOGHQV31BEV/3czk=
+			tHQ93eOBYyulZZ1xsrBcGxDKZ1XgjiGdcjAnnbjvKJY=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6cMY2Q08ULDpte7UZsp68y7h+1pBYLTyjz+kMpUPxfc=
+			JuN/LRq0a9yOWPOg5AVV881wYLm5nr3XSjop/iWH3AE=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zpX6mAFxbc5mHPLhYXVdkPQXVCqMp28jxjRNz0E0AcU=
+			8e2dx1M8QCxDNQN1gcTRmOIjEFAEoGiKxzXWydnAzHE=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			R3n5Uczg3dnPVWkCnVqotKwDKEc5bYRbBNODQNirx34=
+			PnbopCrtWzLuNz+3R0Xi1DQH+xLEDJQ9n+MKo254zPo=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OvsX98wb4giGoITisO3rCF3LayfvgIz600ad94GAva4=
+			H6dRd1EjrLthFLUeebId7LjaJma1NsyVBmIxqfXerRI=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			smkPwdKPybPivvrUjvsu7tuqV5C9QoIsO0tTdYhrEXE=
+			DynJ2w4l8d2xKicFYgJat97HnHCgo2K0kx4KFROCTq4=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OvsX98wb4giGoITisO3rCF3LayfvgIz600ad94GAva4=
+			H6dRd1EjrLthFLUeebId7LjaJma1NsyVBmIxqfXerRI=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9i0lNHPcH5oYsRf4VsIgwICTqzs+ccu9W51BXhgumQo=
+			jvsbVqPUNQLfNfoDm/PbVTWeRbU6w//7B/wHiOQzgj0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

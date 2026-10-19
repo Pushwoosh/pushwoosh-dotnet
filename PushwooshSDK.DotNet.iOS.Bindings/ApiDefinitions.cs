@@ -263,14 +263,9 @@ namespace Com.Pushwoosh.iOS
         void AddJavascriptInterface(PWJavaScriptInterface @interface, NSString name);
     }
 
-    // @interface PWInlineInAppView : UIView
-    [BaseType(typeof(UIView))]
-    public interface PWInlineInAppView
-    {
-        // @property (nonatomic) NSString * identifier;
-        [Export("identifier")]
-        string Identifier { get; set; }
-    }
+    // PWInlineInAppView is gone from the native SDK since 7.x; the managed stand-in lives in
+    // PWInlineInAppView.cs. Bound here, the static registrar would reference the missing native
+    // class and every iOS app would fail to link.
 
     // @protocol PWInboxMessageProtocol <NSObject>
     [Protocol]

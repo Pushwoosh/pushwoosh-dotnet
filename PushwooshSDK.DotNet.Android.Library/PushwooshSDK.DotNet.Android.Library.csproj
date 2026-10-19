@@ -1,6 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net8.0-android</TargetFramework>
+    <!-- net8 on an 8.x SDK, net10 on a 10.x one: see PushwooshSDK.DotNet.csproj -->
+    <TargetFramework Condition="$([MSBuild]::VersionGreaterThanOrEquals('$(NETCoreSdkVersion)', '10.0'))">net10.0-android</TargetFramework>
     <SupportedOSPlatformVersion>23</SupportedOSPlatformVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -42,5 +44,15 @@
     <PackageReference Include="Xamarin.GooglePlayServices.CloudMessaging" Version="117.1.0" />
     <PackageReference Include="Xamarin.AndroidX.SwipeRefreshLayout" Version="1.1.0.18" />
     <PackageReference Include="Xamarin.AndroidX.ConstraintLayout" Version="2.1.4.10" />
+  </ItemGroup>
+  <!-- net10 build inputs. The net10 group of the nuspec moves Work.Runtime to 2.10.2.1 (see the
+       comment there), and that pulls AndroidX.Core 1.16.0.3 and Lifecycle 2.9.2.1, which in turn
+       need Arch.Core 2.2.0.18. Left at the net8 versions, these direct references sit below what
+       the graph resolves and restore fails with NU1605. net8 keeps the versions above. -->
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0-android'">
+    <PackageReference Update="Xamarin.AndroidX.Work.Runtime" Version="2.10.2.1" />
+    <PackageReference Update="Xamarin.AndroidX.Core" Version="1.16.0.3" />
+    <PackageReference Update="Xamarin.AndroidX.Arch.Core.Common" Version="2.2.0.18" />
+    <PackageReference Update="Xamarin.AndroidX.Arch.Core.Runtime" Version="2.2.0.18" />
   </ItemGroup>
 </Project>

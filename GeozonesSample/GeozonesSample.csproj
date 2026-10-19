@@ -13,13 +13,13 @@
 		<ApplicationTitle>GeozonesSample</ApplicationTitle>
 
 		<!-- App Identifier -->
-		<ApplicationId>com.pushwoosh.newdemo</ApplicationId>
+		<ApplicationId>com.pushwoosh.sampleapp</ApplicationId>
 
 		<!-- Versions -->
 		<ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
 		<ApplicationVersion>1</ApplicationVersion>
 
-		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">11.0</SupportedOSPlatformVersion>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">15.0</SupportedOSPlatformVersion>
 		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">23.0</SupportedOSPlatformVersion>
 	</PropertyGroup>
 
@@ -30,6 +30,9 @@
 	     when the entitlement is present. -->
 	<PropertyGroup Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">
 	  <CodesignEntitlements>Platforms/iOS/Entitlements.plist</CodesignEntitlements>
+	  <!-- Same split as Sample/: PushwooshSampleApp on iOS, where the APNs certificate is
+	       issued, and sampleapp on Android, where google-services.json declares the package. -->
+	  <ApplicationId>com.pushwoosh.PushwooshSampleApp</ApplicationId>
 	</PropertyGroup>
 
 	<PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net8.0-ios|AnyCPU'">

@@ -44,6 +44,12 @@
     <attr path="/api/package[@name='com.pushwoosh.inbox.ui.presentation.view.adapter.inbox']/class[@name='InboxViewHolder']/method[@name='onBindViewHolder']/parameter[1]" name="managedType">AndroidX.RecyclerView.Widget.RecyclerView.ViewHolder</attr>
     <attr path="/api/package[@name='com.pushwoosh.inbox.ui.presentation.view.adapter.inbox']/class[@name='InboxAdapter']/method[@name='onBindViewHolder']/parameter[1]" name="managedType">AndroidX.RecyclerView.Widget.RecyclerView.ViewHolder</attr>
     <attr path="/api/package[@name='com.pushwoosh.inbox.ui.presentation.view.adapter']/class[@name='BaseRecyclerAdapter']/method[@name='onCreateViewHolder']" name="return">AndroidX.RecyclerView.Widget.RecyclerView.ViewHolder</attr>
+    <!-- Since Android SDK 6.12.0 inbox-ui has rich card view holders and a carousel slide adapter
+         with the same erased generics as InboxViewHolder and InboxAdapter above: without these
+         the overrides do not match and the build fails with CS0534. -->
+    <attr path="/api/package[@name='com.pushwoosh.inbox.ui.presentation.view.adapter.inbox']/class/method[@name='fillView']/parameter[1]" name="managedType">Java.Lang.Object</attr>
+    <attr path="/api/package[@name='com.pushwoosh.inbox.ui.presentation.view.adapter.inbox']/class[@name='CarouselInboxViewHolder.SlideAdapter']/method[@name='onBindViewHolder']/parameter[1]" name="managedType">AndroidX.RecyclerView.Widget.RecyclerView.ViewHolder</attr>
+    <attr path="/api/package[@name='com.pushwoosh.inbox.ui.presentation.view.adapter.inbox']/class[@name='CarouselInboxViewHolder.SlideAdapter']/method[@name='onCreateViewHolder']" name="managedReturn">AndroidX.RecyclerView.Widget.RecyclerView.ViewHolder</attr>
     <remove-node path="/api/package[@name='com.pushwoosh.inbox.ui.model.customizing.formatter']/interface[@name='InboxDateFormatter']" />
     <remove-node path="/api/package[@name='com.pushwoosh.inbox.ui.model.customizing.formatter']/interface[@name='Formatter']" />
     

@@ -1,10 +1,17 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
+		<!-- The package ships net8 and net10, and no single SDK can build both: the android and
+		     ios workloads of a 10.x SDK carry net9 and net10 packs only, so net8.0-android fails
+		     there with NETSDK1135 and net8.0-ios with NETSDK1140. Each SDK therefore sees only the
+		     targets it can build — the root global.json builds net8 on an 8.x SDK, tools/build.bash
+		     builds net10 again from tools/sdk10, whose global.json selects a 10.x SDK. Every
+		     project the package is made of carries the same switch. -->
 		<TargetFrameworks>net8.0;net8.0-android;net8.0-ios</TargetFrameworks>
+		<TargetFrameworks Condition="$([MSBuild]::VersionGreaterThanOrEquals('$(NETCoreSdkVersion)', '10.0'))">net10.0;net10.0-android;net10.0-ios</TargetFrameworks>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<OutputType>Library</OutputType>
-		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">11.0</SupportedOSPlatformVersion>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">15.0</SupportedOSPlatformVersion>
 		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">23.0</SupportedOSPlatformVersion>
 
 		<AssemblyName>PushwooshSDK.DotNet</AssemblyName>

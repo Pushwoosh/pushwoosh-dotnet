@@ -1,0 +1,32 @@
+<Project>
+  <!-- Shipped under buildTransitive/<ios tfm>/ only. NuGet picks lib/ folders by the target
+       platform version of the SDK, never by SupportedOSPlatformVersion, so nothing else stops an
+       app with a lower minimum from building: it would then die in dyld on iOS 11-14, because the
+       native Pushwoosh iOS SDK 7.x frameworks are built for iOS 15.0. -->
+  <Target Name="_PushwooshCheckMinimumIOSVersion"
+          BeforeTargets="PrepareForBuild"
+          Condition="'$(SupportedOSPlatformVersion)' != '' And $([MSBuild]::VersionLessThan('$(SupportedOSPlatformVersion)', '15.0'))">
+    <Error Code="PW0001"
+           Text="Pushwoosh.DotNet requires iOS 15.0 or later: the native Pushwoosh iOS SDK it ships is built for iOS 15.0. Set SupportedOSPlatformVersion for the iOS target to 15.0 or higher (it is $(SupportedOSPlatformVersion))." />
+  </Target>
+
+  <!-- Pushwoosh.DotNet.Geozones before 2.1.0 is linked against the iOS SDK 6.x: its binary takes
+       PWNetworkModule, PWRequest and PWLogInternal from PushwooshFramework, which 7.x moved to
+       PushwooshCore or dropped, so the app dies in dyld at launch. Its range on this package,
+       [2.0.x, 3.0.0), lets NuGet pair the two without a warning, directly or transitively.
+       Geozones 2.1.0 and later set _PushwooshGeozonesIOSSdk7 from their own buildTransitive
+       targets, so a Geozones in the graph without it is an old one. A marker and not a version
+       check, because the packages built from this tree carry the previous version until a
+       release bumps the nuspec. -->
+  <Target Name="_PushwooshCheckGeozonesVersion"
+          AfterTargets="ResolvePackageAssets"
+          Condition="'$(_PushwooshGeozonesIOSSdk7)' != 'true'">
+    <ItemGroup>
+      <_PushwooshOldGeozones Include="@(ResolvedCompileFileDefinitions)"
+                             Condition="'%(ResolvedCompileFileDefinitions.NuGetPackageId)' == 'Pushwoosh.DotNet.Geozones'" />
+    </ItemGroup>
+    <Error Code="PW0002"
+           Condition="'@(_PushwooshOldGeozones)' != ''"
+           Text="Pushwoosh.DotNet 2.1.0 and later require Pushwoosh.DotNet.Geozones 2.1.0 or later: Geozones 2.0.x is linked against the iOS SDK 6.x and crashes at launch with the 7.x frameworks this package ships. Update Pushwoosh.DotNet.Geozones to 2.1.0." />
+  </Target>
+</Project>

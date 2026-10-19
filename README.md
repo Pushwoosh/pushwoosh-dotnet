@@ -55,7 +55,7 @@
 | | On the device | In your project |
 |---|---|---|
 | .NET | — | 8.0 or newer |
-| iOS | 11.0+ | `net8.0-ios11.0` or higher |
+| iOS | 15.0+ | `SupportedOSPlatformVersion` 15.0 or higher |
 | Android | API 23+ | `net8.0-android34.0` or higher |
 
 The two columns are different things, and mixing them up on Android breaks push **silently**. The

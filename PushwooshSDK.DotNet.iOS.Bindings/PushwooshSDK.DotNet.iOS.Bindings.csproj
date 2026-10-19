@@ -1,6 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net8.0-ios</TargetFramework>
+    <!-- net8 on an 8.x SDK, net10 on a 10.x one: see PushwooshSDK.DotNet.csproj -->
+    <TargetFramework Condition="$([MSBuild]::VersionGreaterThanOrEquals('$(NETCoreSdkVersion)', '10.0'))">net10.0-ios</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>true</ImplicitUsings>
     <IsBindingProject>true</IsBindingProject>
@@ -27,6 +29,18 @@
   </ItemGroup>
   <ItemGroup>
     <NativeReference Include="PushwooshFramework.xcframework">
+      <Kind>Framework</Kind>
+      <SmartLink>False</SmartLink>
+      <ForceLoad>True</ForceLoad>
+    </NativeReference>
+    <!-- Since iOS SDK 7.x PushwooshFramework links these two dynamically (otool -L), so the app
+         must embed them as well, or it dies in dyld at launch. -->
+    <NativeReference Include="PushwooshCore.xcframework">
+      <Kind>Framework</Kind>
+      <SmartLink>False</SmartLink>
+      <ForceLoad>True</ForceLoad>
+    </NativeReference>
+    <NativeReference Include="PushwooshBridge.xcframework">
       <Kind>Framework</Kind>
       <SmartLink>False</SmartLink>
       <ForceLoad>True</ForceLoad>

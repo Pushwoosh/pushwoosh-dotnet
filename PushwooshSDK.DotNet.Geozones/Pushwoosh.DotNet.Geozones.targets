@@ -1,0 +1,9 @@
+<Project>
+  <!-- Shipped under buildTransitive/<ios tfm>/ only. Tells Pushwoosh.DotNet.targets that this
+       Geozones is built against the iOS SDK 7.x. A Geozones without it, 2.0.x and older, dies in
+       dyld at launch next to the 7.x frameworks of the core package, which then refuses the build
+       with PW0002. -->
+  <PropertyGroup>
+    <_PushwooshGeozonesIOSSdk7>true</_PushwooshGeozonesIOSSdk7>
+  </PropertyGroup>
+</Project>

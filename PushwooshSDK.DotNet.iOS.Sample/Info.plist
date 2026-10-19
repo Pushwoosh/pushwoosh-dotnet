@@ -5,7 +5,7 @@
 	<key>CFBundleDisplayName</key>
 	<string>PushwooshSDK.DotNet.iOS.Sample</string>
 	<key>CFBundleIdentifier</key>
-	<string>com.pushwoosh.newdemo</string>
+	<string>com.pushwoosh.PushwooshSampleApp</string>
 	<key>CFBundleShortVersionString</key>
 	<string>1.0</string>
 	<key>CFBundleVersion</key>

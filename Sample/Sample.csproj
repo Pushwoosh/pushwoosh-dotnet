@@ -12,14 +12,14 @@
 		<ApplicationTitle>Sample</ApplicationTitle>
 
 		<!-- App Identifier -->
-		<ApplicationId>com.pushwoosh.newdemo</ApplicationId>
+		<ApplicationId>com.pushwoosh.sampleapp</ApplicationId>
 		<ApplicationIdGuid>21c01e3f-9d03-4863-b534-045c7bbe8c81</ApplicationIdGuid>
 
 		<!-- Versions -->
 		<ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
 		<ApplicationVersion>1</ApplicationVersion>
 
-		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">11.0</SupportedOSPlatformVersion>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">15.0</SupportedOSPlatformVersion>
 		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">23.0</SupportedOSPlatformVersion>
 	</PropertyGroup>
 
@@ -30,6 +30,10 @@
 	     token when the entitlement is present. -->
 	<PropertyGroup Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">
 	  <CodesignEntitlements>Platforms/iOS/Entitlements.plist</CodesignEntitlements>
+	  <!-- iOS carries its own identifier, matching the other plugins' samples: the
+	       application's APNs certificate is issued for PushwooshSampleApp. Android stays
+	       on sampleapp, which is the package google-services.json declares. -->
+	  <ApplicationId>com.pushwoosh.PushwooshSampleApp</ApplicationId>
 	</PropertyGroup>
 
 	<PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net8.0-ios|AnyCPU'">

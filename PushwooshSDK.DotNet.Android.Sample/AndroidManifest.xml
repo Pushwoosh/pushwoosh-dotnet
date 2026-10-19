@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.pushwoosh.demoapp" android:versionCode="1" android:versionName="1.0">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.pushwoosh.sampleapp" android:versionCode="1" android:versionName="1.0">
 	<application android:allowBackup="true" android:icon="@mipmap/appicon" android:supportsRtl="true">
 		<meta-data android:name="com.pushwoosh.appid" android:value="XXXXX-XXXXX" />
 	</application>

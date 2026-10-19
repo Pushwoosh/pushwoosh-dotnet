@@ -1,0 +1,58 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 5.10 (swiftlang-5.10.0.13 clang-1500.3.9.4)
+// swift-module-flags: -target arm64-apple-tvos17.5 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-bare-slash-regex -module-name PushwooshFramework
+import Foundation
+import PushwooshBridge
+import PushwooshCore
+@_exported import PushwooshFramework
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+extension PushwooshFramework.Pushwoosh {
+  public static var LiveActivities: any PushwooshBridge.PWLiveActivities.Type {
+    get
+  }
+  public static var debug: any PushwooshCore.PWDebug.Type {
+    get
+  }
+  public static var VoIP: any PushwooshBridge.PWVoIP.Type {
+    get
+  }
+  public static var TVoS: any PushwooshBridge.PWTVoS.Type {
+    get
+  }
+  public static var ForegroundPush: any PushwooshBridge.PWForegroundPush.Type {
+    get
+  }
+  public static var Keychain: any PushwooshBridge.PWKeychain.Type {
+    get
+  }
+  public static var configure: PushwooshCore.PushwooshConfig.Type {
+    get
+  }
+}
+@available(iOS 13.0, macOS 10.15, tvOS 13.0, watchOS 6.0, *)
+extension PushwooshFramework.PWInbox {
+  #if compiler(>=5.3) && $AsyncAwait
+  public static func loadMessages() async throws -> [any PushwooshCore.PWInboxMessageProtocol]
+  #endif
+  #if compiler(>=5.3) && $AsyncAwait
+  public static func unreadMessagesCount() async throws -> Swift.Int
+  #endif
+  #if compiler(>=5.3) && $AsyncAwait
+  public static func messagesCount() async throws -> Swift.Int
+  #endif
+  #if compiler(>=5.3) && $AsyncAwait
+  public static func messagesWithNoActionPerformedCount() async throws -> Swift.Int
+  #endif
+  #if compiler(>=5.3) && $AsyncAwait
+  public static func resyncInboxForNewUserId() async -> Swift.UInt
+  #endif
+}
+extension PushwooshCore.PushwooshConfig {
+  public static var delegate: (any PushwooshFramework.PWMessagingDelegate)? {
+    get
+    set
+  }
+}
