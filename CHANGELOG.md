@@ -3,6 +3,61 @@
 All notable changes to the Pushwoosh .NET MAUI SDK are documented here.
 The format is based on Keep a Changelog and this project adheres to Semantic Versioning.
 
+## 2.2.0
+
+.NET 11 and MAUI 11 apps can use both packages: they restore without NU1608 on Android and pass the
+App Store check on iOS. The bundled native SDKs move to the latest releases. Upgrade if you build
+with .NET 11; on .NET 8 and .NET 10 the update brings the native fixes below.
+
+### Packages
+- Pushwoosh.DotNet: 2.2.0
+- Pushwoosh.DotNet.Geozones: 2.2.0
+
+### Native SDKs
+- Android SDK: 6.17.11 (was 6.17.0)
+- iOS SDK: 7.3.3 (was 7.2.10)
+
+### Before you upgrade
+
+**iOS: the web view callbacks of `PWJavaScriptInterface` take `WKWebView`.** `OnWebViewStartLoad`,
+`OnWebViewFinishLoad` and `OnWebViewStartClose` were declared with `UIWebView`, while the native SDK
+passes a `WKWebView`. If your app overrides any of them, change the parameter type to
+`WebKit.WKWebView`. Apps that do not use these callbacks have nothing to change.
+
+**Android and iOS: single-brace placeholders inside `<script>` in rich media are left as they are.**
+If a script needs a tag value, put the placeholder in an attribute, for example
+`<body data-name="{Name|text|}">`, and read it from the script.
+
+### Fixed
+
+- **iOS: App Store Connect rejected MAUI 11 apps with ITMS-90809 (deprecated `UIWebView`).** The
+  package no longer brings a reference to `UIWebView` into the app.
+- **Android: .NET 11 / MAUI 11 apps got NU1608 on restore**, fatal with warnings as errors. The
+  package now declares AndroidX versions that match .NET 11; the assemblies are the .NET 10 ones.
+- The quick start on the nuget.org page did not compile against the current API.
+
+### Changed (from the native SDKs)
+
+- Android: the SDK works in Release builds minified with R8 9.6 and later, with no extra keep rules.
+- Android: the push token reaches Pushwoosh after Firebase rotates it, even if the device was offline
+  at that moment.
+- Android: the app keeps running when the system WebView cannot be created to show a rich media.
+- Android: tapping the summary of a notification group removes only the opened notification.
+- Android: the inbox UI shows up to three buttons set in the Control Panel on a message card. The C#
+  `InboxMessage` does not carry them.
+- iOS: an app restored from another device's backup no longer registers that device's push token.
+- iOS: once notifications are allowed, `Registered` is raised on every launch, also without a call to
+  `Register()`, unless the app called `Unregister()`.
+- iOS: push links open in the app when the domain's `apple-app-site-association` excludes some links
+  by query parameters, for example Branch links.
+- Android and iOS: inline scripts in rich media run as written.
+- Android and iOS: the time zone is reported by name, for example `Europe/Paris`, so scheduled pushes
+  follow daylight saving time.
+- Android and iOS: `PW_ScreenOpen` is no longer sent for the SDK's own screens on Android or twice
+  for the same screen on iOS.
+- Geozones, Android: entering and leaving a zone is reported to the SDK.
+- Geozones, Android and iOS: zones that come without a distance are tracked.
+
 ## 2.1.0
 
 Both packages now ship a .NET 10 build next to the .NET 8 one, and the bundled native SDKs move to

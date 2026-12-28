@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
     <metadata>
         <id>Pushwoosh.DotNet.Geozones</id>
-        <version>2.1.0</version>
+        <version>2.2.0</version>
         <title>Pushwoosh .Net Geozones SDK</title>
         <authors>Pushwoosh</authors>
         <owners>Pushwoosh</owners>
@@ -24,24 +24,24 @@
                  would hard-fail with NU1107 the day a second add-on package pins a
                  different core version. tools/release.bash rewrites both bounds. -->
             <group targetFramework="net8.0">
-              <dependency id="Pushwoosh.DotNet" version="[2.1.0, 3.0.0)" />
+              <dependency id="Pushwoosh.DotNet" version="[2.2.0, 3.0.0)" />
             </group>
             <group targetFramework="net8.0-android34.0">
-              <dependency id="Pushwoosh.DotNet" version="[2.1.0, 3.0.0)" />
+              <dependency id="Pushwoosh.DotNet" version="[2.2.0, 3.0.0)" />
               <dependency id="Xamarin.GooglePlayServices.Location" version="121.0.1.4" />
             </group>
             <group targetFramework="net8.0-ios15.0">
-              <dependency id="Pushwoosh.DotNet" version="[2.1.0, 3.0.0)" />
+              <dependency id="Pushwoosh.DotNet" version="[2.2.0, 3.0.0)" />
             </group>
             <group targetFramework="net10.0">
-              <dependency id="Pushwoosh.DotNet" version="[2.1.0, 3.0.0)" />
+              <dependency id="Pushwoosh.DotNet" version="[2.2.0, 3.0.0)" />
             </group>
             <group targetFramework="net10.0-android36.0">
-              <dependency id="Pushwoosh.DotNet" version="[2.1.0, 3.0.0)" />
+              <dependency id="Pushwoosh.DotNet" version="[2.2.0, 3.0.0)" />
               <dependency id="Xamarin.GooglePlayServices.Location" version="121.0.1.4" />
             </group>
             <group targetFramework="net10.0-ios26.0">
-              <dependency id="Pushwoosh.DotNet" version="[2.1.0, 3.0.0)" />
+              <dependency id="Pushwoosh.DotNet" version="[2.2.0, 3.0.0)" />
             </group>
         </dependencies>
       </metadata>
@@ -59,7 +59,7 @@
           <file src="bin/Release/net8.0/PushwooshSDK.DotNet.Geozones.dll" target="lib/net8.0"/>
           <file src="bin/Release/net8.0/PushwooshSDK.DotNet.Geozones.xml" target="lib/net8.0" />
         <!--Android-->
-	      <file src="../PushwooshSDK.DotNet.Geozones.Android.Bindings/Jars/pushwoosh-location_v6.17.0.aar" target="lib/net8.0-android34.0/pushwoosh-location_v6.17.0.aar" />
+	      <file src="../PushwooshSDK.DotNet.Geozones.Android.Bindings/Jars/pushwoosh-location_v6.17.11.aar" target="lib/net8.0-android34.0/pushwoosh-location_v6.17.11.aar" />
 
           <file src="bin/Release/net8.0-android/PushwooshSDK.DotNet.Geozones.dll" target="lib/net8.0-android34.0" />
           <file src="bin/Release/net8.0-android/PushwooshSDK.DotNet.Geozones.xml" target="lib/net8.0-android34.0" />
@@ -80,7 +80,7 @@
           <file src="bin/Release/net10.0/PushwooshSDK.DotNet.Geozones.dll" target="lib/net10.0"/>
           <file src="bin/Release/net10.0/PushwooshSDK.DotNet.Geozones.xml" target="lib/net10.0" />
 
-          <file src="../PushwooshSDK.DotNet.Geozones.Android.Bindings/Jars/pushwoosh-location_v6.17.0.aar" target="lib/net10.0-android36.0/pushwoosh-location_v6.17.0.aar" />
+          <file src="../PushwooshSDK.DotNet.Geozones.Android.Bindings/Jars/pushwoosh-location_v6.17.11.aar" target="lib/net10.0-android36.0/pushwoosh-location_v6.17.11.aar" />
 
           <file src="bin/Release/net10.0-android/PushwooshSDK.DotNet.Geozones.dll" target="lib/net10.0-android36.0" />
           <file src="bin/Release/net10.0-android/PushwooshSDK.DotNet.Geozones.xml" target="lib/net10.0-android36.0" />

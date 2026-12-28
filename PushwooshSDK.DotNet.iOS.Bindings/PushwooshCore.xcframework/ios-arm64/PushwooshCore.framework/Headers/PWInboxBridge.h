@@ -9,6 +9,7 @@
 #import <Foundation/Foundation.h>
 
 @protocol PWInboxMessageProtocol;
+@class PWInboxTabs;
 
 /// Bridge protocol exposing the inbox backend (PushwooshFramework's `PWInbox`)
 /// to the optional UI module `PushwooshInboxKit` without a hard compile-time
@@ -35,9 +36,25 @@
 + (void)deleteMessagesWithCodes:(NSArray<NSString *> *)codes;
 + (void)performActionForMessageWithCode:(NSString *)code;
 
-/// Reports the open alone; see `+[PWInbox reportActionForMessageWithCode:]`.
+/// Reports the open alone; see `[[Pushwoosh inbox] reportActionForMessageWithCode:]`.
 + (void)reportActionForMessageWithCode:(NSString *)code;
 + (void)markAllMessagesAsRead;
 + (void)deleteAllReadMessages;
+
+@optional
+
+/// The Control-Panel-configured Inbox tab list, as fresh as the last completed
+/// `loadMessagesWithCompletion:`. `nil` means this app has no tabs configured.
++ (PWInboxTabs *)getTabs;
+
+@end
+
+/// Bridge for the Inbox calls added after `PWInbox` was deprecated. The inbox backend adopts it
+/// privately, so the calls reach `PushwooshInboxKit` without appearing on the public `PWInbox` class.
+/// Apps use `Pushwoosh.inbox` instead.
+@protocol PWInboxButtonsBridge <NSObject>
+
+/// Reports a tap on a server button of the message; see `[[Pushwoosh inbox] reportButtonClickForMessageWithCode:buttonId:]`.
++ (void)reportButtonClickForMessageWithCode:(NSString *)code buttonId:(NSString *)buttonId;
 
 @end

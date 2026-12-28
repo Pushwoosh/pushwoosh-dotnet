@@ -22,7 +22,7 @@
 		</data>
 		<key>Headers/PWConfig.h</key>
 		<data>
-		KolMIMs7HhpIFpZiRIgfRhz4BB8=
+		yOswQKLif3IGExbzVwp3XWhtwjs=
 		</data>
 		<key>Headers/PWCoreUtils.h</key>
 		<data>
@@ -36,21 +36,29 @@
 		<data>
 		POaPl9o/kXJM95lX3bjLB9pEdN8=
 		</data>
+		<key>Headers/PWGetInlineBannersRequest.h</key>
+		<data>
+		h/pGHXUrJS8zMFsrSqHbyhGdVBM=
+		</data>
 		<key>Headers/PWInAppManager.h</key>
 		<data>
-		+bGDe5KdMfEOkh2uyejUz8pnK4g=
+		3uC+Go9oZIfp/QTtNDY/EN+OMfw=
 		</data>
 		<key>Headers/PWInboxBridge.h</key>
 		<data>
-		K3UWjEZKfEjGdnGpDgdTvRuVs9g=
+		Kx3BBSrrop8fedkY6vNHdkFfbtE=
+		</data>
+		<key>Headers/PWInboxMessageButton.h</key>
+		<data>
+		+U9Ec+R332AwtqiTvjs3gihf24M=
 		</data>
 		<key>Headers/PWInboxMessageInternal+Status.h</key>
 		<data>
-		zf9ssSph044kH/NkAcmb3XLDCD0=
+		4143vuBARMThgqldpHVuIIpb0HA=
 		</data>
 		<key>Headers/PWInboxMessageInternal.h</key>
 		<data>
-		uvfRj7nuvw8TfgkuFTcoEbDx5as=
+		StkCI8eZj+QxDnVgeT8zCnrhBV4=
 		</data>
 		<key>Headers/PWInboxMessagesRequest.h</key>
 		<data>
@@ -58,19 +66,27 @@
 		</data>
 		<key>Headers/PWInboxService.h</key>
 		<data>
-		HUa/bSYJzVNDCNj+s0I0ozPYGB4=
+		nyhUMHz5wIh8iJFaeOJI0I+GfEU=
 		</data>
 		<key>Headers/PWInboxStorage.h</key>
 		<data>
-		W3wyPZ/THPjoVgmdSbM4G0dMrAo=
+		fNU3SRzBFf8PRqntJ1o5T37uXlM=
+		</data>
+		<key>Headers/PWInboxTabs.h</key>
+		<data>
+		NWgodXLCDFy+Z19yFyezgJMi8LE=
 		</data>
 		<key>Headers/PWInboxTypes.h</key>
 		<data>
-		Aa8jpdqSFtPZrOR2E2G8eOEvdzc=
+		cWE5P6sp3BJ2NUrK37mvdPO0FJQ=
 		</data>
 		<key>Headers/PWInboxUpdateStatusRequest.h</key>
 		<data>
-		GK9uUAabUuDjMcUdB52ojDYJpjQ=
+		VmMkHtHwpdle1FWv+gM7nIQ1yNw=
+		</data>
+		<key>Headers/PWInlineHTMLView.h</key>
+		<data>
+		grkPIiaNkNf5+OILQ+scMiQPouE=
 		</data>
 		<key>Headers/PWIntegrationValidator.h</key>
 		<data>
@@ -78,15 +94,15 @@
 		</data>
 		<key>Headers/PWLegacyRichMedia.h</key>
 		<data>
-		pSdkgYh5hzuHFtlJozoHA8U48NM=
+		/2VOgJhyLSr8UNYr1qTVYl0RvzE=
 		</data>
 		<key>Headers/PWManagerBridge.h</key>
 		<data>
-		hwp3Kx3kQrkV3X7qualuFhZ5ZVc=
+		PC0UUbjM/W8kyoVI/QY1SW/Y3Mo=
 		</data>
 		<key>Headers/PWMedia.h</key>
 		<data>
-		5N4XpaO0vsxfaBrfV6Cy5JszsRQ=
+		r3ozNEOZumjn1SHeG0exZZUdJbw=
 		</data>
 		<key>Headers/PWMessage+Internal.h</key>
 		<data>
@@ -114,11 +130,11 @@
 		</data>
 		<key>Headers/PWPreferences.h</key>
 		<data>
-		exPxVh/J6L/UZJuXyPYcgCOdMY8=
+		I3urSYosIkDlVHXNO9g4/aBDaPc=
 		</data>
 		<key>Headers/PWPushPrimerBuilder.h</key>
 		<data>
-		PidENxgw8WEBUbj09CMc68awvcg=
+		m3zXNe82Xv+r3+iWyJQ2Ebxctso=
 		</data>
 		<key>Headers/PWRequest.h</key>
 		<data>
@@ -138,7 +154,7 @@
 		</data>
 		<key>Headers/PWRichMediaManager.h</key>
 		<data>
-		ExVmXbZDWKq8mMpIonP3QEwWR70=
+		kBQlncLZVfOC0mQw68UgJ1QwTY0=
 		</data>
 		<key>Headers/PWRichMediaStyle.h</key>
 		<data>
@@ -148,17 +164,21 @@
 		<data>
 		sC5YozPeaZrnYUZmqR1s9dU0sUk=
 		</data>
+		<key>Headers/PWTrackInlineEventRequest.h</key>
+		<data>
+		R4JUK+wYyFEfF5cNUUSR8GnDSIs=
+		</data>
 		<key>Headers/PWTypes.h</key>
 		<data>
 		fapJ7Xb5vqtwuIXYbbIdirFbwWY=
 		</data>
 		<key>Headers/PushwooshConfig.h</key>
 		<data>
-		NWpR11SDtcaWONhKQ+eJNklQACY=
+		c7bVHt4eQihYFiMx+e3gppunwYk=
 		</data>
 		<key>Headers/PushwooshCore.h</key>
 		<data>
-		+5jhYBGZPEMtWLIIB4OX61ECsUY=
+		9Ats4k+aAYUInCaGIQ3KijxFPIY=
 		</data>
 		<key>Headers/PushwooshLog.h</key>
 		<data>
@@ -166,7 +186,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Os7YbRUxB7A0NjmjgLEMuPqXq2E=
+		PNGiAfLtdyMFV2HXfy17rgsgkDQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -196,6 +216,14 @@
 		<data>
 		BW17Xs8hFWf99b7FLNKoHdxbY+8=
 		</data>
+		<key>PrivateHeaders/PWDelayedDeliveryUploader.h</key>
+		<data>
+		VqqbubBfJE4tvvi/WgAHjyrUKEk=
+		</data>
+		<key>PrivateHeaders/PWDeliveryDelayWindow.h</key>
+		<data>
+		5BdquZiAO+FxVn2iTu71VyTIj+s=
+		</data>
 		<key>PrivateHeaders/PWEasyJSWKWebView.h</key>
 		<data>
 		tgVra6Jg4d1LbU/4UycDLjKBibA=
@@ -206,11 +234,15 @@
 		</data>
 		<key>PrivateHeaders/PWInAppMessagesManager.h</key>
 		<data>
-		+eFXs5g7ezuKU2hAmuhMhyGBxco=
+		rMTsH12FFePvvNHFo/9HsEEX/68=
 		</data>
 		<key>PrivateHeaders/PWInAppStorage.h</key>
 		<data>
 		dzr5bql55CTsds8MCv80sHI9Hhg=
+		</data>
+		<key>PrivateHeaders/PWMessageDeliveryRequest+Internal.h</key>
+		<data>
+		YHcDwqGqNhDxnoITvjQVos/yK6Y=
 		</data>
 		<key>PrivateHeaders/PWMessageViewController.h</key>
 		<data>
@@ -250,7 +282,7 @@
 		</data>
 		<key>PrivateHeaders/PWPushNotificationsManager.common.h</key>
 		<data>
-		Sd3bSoFWUS5aXSMFPqKJ9tRICoo=
+		WzhM7JgyK3mtP1FvKTDXXxqb+y8=
 		</data>
 		<key>PrivateHeaders/PWPushNotificationsManager.h</key>
 		<data>
@@ -258,15 +290,19 @@
 		</data>
 		<key>PrivateHeaders/PWPushPrimerPresenter.h</key>
 		<data>
-		kj+1e3E8VCfB9/y0FUV6XW/B7Vw=
+		eClzsHvM6Ge6HY+/NUKjHu0PL5k=
 		</data>
 		<key>PrivateHeaders/PWPushPrimerViewController.h</key>
 		<data>
 		M4w6sVrSMyOZMnNcrrEtJZptBA8=
 		</data>
+		<key>PrivateHeaders/PWRequestManager+Internal.h</key>
+		<data>
+		C65AlX7wEcNrk2PHV+PAlusrbTY=
+		</data>
 		<key>PrivateHeaders/PWResource.h</key>
 		<data>
-		7o8mwlNuc5WVu9bBhvrfEgt2L9o=
+		IiPSy0KMWdu6beTpEh8Dpbvz2ck=
 		</data>
 		<key>PrivateHeaders/PWRichMedia+Internal.h</key>
 		<data>
@@ -278,7 +314,7 @@
 		</data>
 		<key>PrivateHeaders/PWRichMediaView.h</key>
 		<data>
-		MvnK9/5oMu2CNFIuB5wIIeJ/RhI=
+		0wehqAzIaNDSQUDQzNxsBA5A8ic=
 		</data>
 		<key>PrivateHeaders/PWRichPushManager.h</key>
 		<data>
@@ -298,7 +334,7 @@
 		</data>
 		<key>PrivateHeaders/PWUtils.common.h</key>
 		<data>
-		QTFbjV3nq7ZYsXAFxsPrI2pyEyc=
+		9zkw2NwxJZpNnU64Y5BPobeHgLk=
 		</data>
 		<key>PrivateHeaders/PWUtils.h</key>
 		<data>
@@ -314,7 +350,7 @@
 		</data>
 		<key>PrivateHeaders/PWWebClient.h</key>
 		<data>
-		ml7s09V7VKYTAw8sjRu+7arfY44=
+		CTCwyHSm4pvgoRfjNoWwg7pxy94=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -351,7 +387,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2tgwTipcSKrJfIoaetDmQIlAMbO4BduiU95hjLd1kqg=
+			y5c6EFAeIf8ItLhArl5vtqfjRF4HdF6sL0GsbJvqPzg=
 			</data>
 		</dict>
 		<key>Headers/PWCoreUtils.h</key>
@@ -375,32 +411,46 @@
 			uVBvWTmCCWC6Wb5/rHnQx1DguUsCm1G6HXYdb0VLPao=
 			</data>
 		</dict>
+		<key>Headers/PWGetInlineBannersRequest.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			blKaUV3PL30oHQs6mC4t1y6LOxBJK0TVlYntKsAYAas=
+			</data>
+		</dict>
 		<key>Headers/PWInAppManager.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ty5pLtA6HgEE87l2mCFGGZpAX1yO1Ai+4r2Vj6sCLHI=
+			waaWbbvT/FojRtZSsxc1GiDUMohYm7cmuyC6nYy8nO4=
 			</data>
 		</dict>
 		<key>Headers/PWInboxBridge.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hT1aU3/XxLM62iRH5fQRzjoCbnVPnAVf3saPXA5qWiI=
+			e/aZzF3MTvvLJrP+h8+kOqBDc/MGWaU39xVgwFpbFbM=
+			</data>
+		</dict>
+		<key>Headers/PWInboxMessageButton.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			uk1l3pY/WAKkQ5wfVTCk2A3UJ+K+tK5+Aj+0x2cDkJc=
 			</data>
 		</dict>
 		<key>Headers/PWInboxMessageInternal+Status.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2ZwOb2OCrkc+s9rG83x923pXB2M6i8PRAZCgfK2FVgA=
+			55KUyEcGMpaY/1Bz1Mmxg7SnMnPMgGn+EGkAPZ+lXPg=
 			</data>
 		</dict>
 		<key>Headers/PWInboxMessageInternal.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+Nqcv/r3ug7n5Wq1oc2BUNZ+1blLA3BSLzNb5IE2Ybg=
+			Z9stbxeOE0Gk9VSDRoHXPeBISXqBcspK9YwjGOXnS5A=
 			</data>
 		</dict>
 		<key>Headers/PWInboxMessagesRequest.h</key>
@@ -414,28 +464,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PI5UaurtBYZFxAiYNn+BuPV+vAiNOj4ZMD1ICfCpMkA=
+			R3eqkFzSkHJBMWjj2zBpbAzWYBvyK/XnKJlGolRK/j8=
 			</data>
 		</dict>
 		<key>Headers/PWInboxStorage.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mUMhXGF5ElDqUM3ZwI+dKxJKQzNSv79R9ELuwUPYSgU=
+			mxvKGLp7yknKyT76sCBR7T5xgmNb7RbPO5zX2KM7L8c=
+			</data>
+		</dict>
+		<key>Headers/PWInboxTabs.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			oMt6ZcXrGuIpTMI03fFoqUV9KktZk7uIt36OWxR7SBg=
 			</data>
 		</dict>
 		<key>Headers/PWInboxTypes.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RX0n8XNARxSGr1EWD1M+rpInSHL33ilCzbE0i64Zn0c=
+			n5St+PMBUanQksPx275lz5BGL0CuvGIVCLhLmhzXvMU=
 			</data>
 		</dict>
 		<key>Headers/PWInboxUpdateStatusRequest.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DbbrRQZ3GwpofQcWGdjo0iSJ4FGdTJIWuCnqXQgGUv8=
+			we+ev2R1EHexcKktuRptixGIn+ypM571s4Ros06+nMQ=
+			</data>
+		</dict>
+		<key>Headers/PWInlineHTMLView.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			4qCJzZM95rJWlzdVjo8ui16iQyGEIXf5YEWoCMbvcUg=
 			</data>
 		</dict>
 		<key>Headers/PWIntegrationValidator.h</key>
@@ -449,21 +513,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			axJjI/d0HkTCM27eJD71T3brLT9wU/L4i75yGRq2JcM=
+			0TUg9sKvIW25HuOJvGp0TlDvQRgXWX8dpavZ5Y/pMsw=
 			</data>
 		</dict>
 		<key>Headers/PWManagerBridge.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bJgWB1Nc/3p1j3CiFhbIrg0IHckoAqslnsgl9F2tXCw=
+			q1e9ADu/HYrsR7IyrWlD9ClDywfqp46tgnRhz3BvOi8=
 			</data>
 		</dict>
 		<key>Headers/PWMedia.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0rBsOYGetCauSwzk+7nkVKCl4iClFnfeARmi9+saRco=
+			qjZ+d+tHS+PR2Zi0qHxXgNwbar3EigIUMs7/F0Gfibo=
 			</data>
 		</dict>
 		<key>Headers/PWMessage+Internal.h</key>
@@ -512,14 +576,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OMl6Vxa73O/YZ3UULicvAzPh3Y9yx17DjHWbPulKJDg=
+			Bh4vsu0OXM4Grgbqa0cYz1PSb2rN9A15gH+ZADUNFDQ=
 			</data>
 		</dict>
 		<key>Headers/PWPushPrimerBuilder.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			l8Aq4vb9Oa9hF2HXAfjucJpXteQLZznmciaMaKklF3g=
+			zR9szweFT0bSc1PJ8Z3zca6hnsTxkO559sA+vZ8z5X8=
 			</data>
 		</dict>
 		<key>Headers/PWRequest.h</key>
@@ -554,7 +618,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ub21vIpLBExzRno5efJJ5KZAkvQ/6CpGz6VjyF+JpU8=
+			B46ub2+QAS8g+EjmflF2EAbLkkfewtrF4gesP6ZFBKw=
 			</data>
 		</dict>
 		<key>Headers/PWRichMediaStyle.h</key>
@@ -571,6 +635,13 @@
 			wYHrCiAHKmUKsidaEsEhvhWuvjPj3NkBCYVjjYH0Nag=
 			</data>
 		</dict>
+		<key>Headers/PWTrackInlineEventRequest.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			HcwFyrQjZcf0f5IRXyD0q18x/AJoR7tp8zDhabjk290=
+			</data>
+		</dict>
 		<key>Headers/PWTypes.h</key>
 		<dict>
 			<key>hash2</key>
@@ -582,14 +653,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pnm9xCmArz7cqGd4W1X8mIkCJvhoAXQu6QqR3fem0MI=
+			Fm8q7GrGtJ8cdqnj/VhJHGbLag5AuRuHwu9GrAUsrpo=
 			</data>
 		</dict>
 		<key>Headers/PushwooshCore.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			u5vv9AlKdPi+0tJ+avSXSsI4FPpze4GDi/xnZyov6qA=
+			BO6Rozzb9WavYhCFSKV2se4165HFtkPhPLCU45+hzTo=
 			</data>
 		</dict>
 		<key>Headers/PushwooshLog.h</key>
@@ -648,6 +719,20 @@
 			WhyLCmL+dCqVq0GBzN7OfUe7BLK//V/Iyb04Kj0JTic=
 			</data>
 		</dict>
+		<key>PrivateHeaders/PWDelayedDeliveryUploader.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			H+5JL1swbM11My9O1IBrxeMVvUFP7elDK0Kj/IjTDi8=
+			</data>
+		</dict>
+		<key>PrivateHeaders/PWDeliveryDelayWindow.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			G3TecHX41Aott+t2MbqZ+iOFqO9IN5ZH9mXX/PTXXKo=
+			</data>
+		</dict>
 		<key>PrivateHeaders/PWEasyJSWKWebView.h</key>
 		<dict>
 			<key>hash2</key>
@@ -666,7 +751,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ICSEsEAfqlKqq8gDYbJdKgcejZN6vLhd+TjLZz7lFzQ=
+			tFKFSfHrcr2vyfIz0iOTrV9D7ta8l/1Z8hWQDSBz5jY=
 			</data>
 		</dict>
 		<key>PrivateHeaders/PWInAppStorage.h</key>
@@ -674,6 +759,13 @@
 			<key>hash2</key>
 			<data>
 			JBM519wc2Ae+sauQPrmaFnl0X5SiFM/oGFWa1ZmuBmo=
+			</data>
+		</dict>
+		<key>PrivateHeaders/PWMessageDeliveryRequest+Internal.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			07o0cYk3oqQJlMWke7KtrbObG/pf4CKZ7Lo1Mso/VVs=
 			</data>
 		</dict>
 		<key>PrivateHeaders/PWMessageViewController.h</key>
@@ -743,7 +835,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zk3NwalayAQoL7cUKvdZpMsjWECIu8j2vI8SG0DO/Q0=
+			VltOPYaRmqKrzbtPJ9xujiQ58ZIxjACMQ0rlGRTCokc=
 			</data>
 		</dict>
 		<key>PrivateHeaders/PWPushNotificationsManager.h</key>
@@ -757,7 +849,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+1YyTkpq2nzAXCUrW9VfOj6eoBKdYZ6K87eZbvEkSiA=
+			k1LxkotYhVmJ5PTZHuinGuZu2ovo2m0hQG4zSXBWopI=
 			</data>
 		</dict>
 		<key>PrivateHeaders/PWPushPrimerViewController.h</key>
@@ -767,11 +859,18 @@
 			z0d517MGZGPeq+UL9GfkT+WFmpGm+PpoCjY/W7RtcLU=
 			</data>
 		</dict>
+		<key>PrivateHeaders/PWRequestManager+Internal.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			+h9ARszDRI0TGnId2dTtvxOhSeT39WHlYPDvjrOoUtU=
+			</data>
+		</dict>
 		<key>PrivateHeaders/PWResource.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GA6o2P8y+pxjI0jaepNBreGGNtfX6aL6B9iA29WMEmY=
+			5HnXPmJzS7wSel7Vu/ftup1AJ3dIHAPJv1NvSOGgzuc=
 			</data>
 		</dict>
 		<key>PrivateHeaders/PWRichMedia+Internal.h</key>
@@ -792,7 +891,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			I4mdAjBa7UcnaZXr2hLhzoCQPLKW/qZUvW9VIv/0JZk=
+			dBfUvEfqC0WB8+EoeeJORlVzevKrIe9a7zFjiOYhpnM=
 			</data>
 		</dict>
 		<key>PrivateHeaders/PWRichPushManager.h</key>
@@ -827,7 +926,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iIZF/ziVk0OQVs65bBZvotCCPGVR3+iLboNBbBLurg0=
+			nM55+DfeALoB9kFsy4i9HJNFDLR10YvYkxerShZWgVk=
 			</data>
 		</dict>
 		<key>PrivateHeaders/PWUtils.h</key>
@@ -855,7 +954,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SnFexv291HVq/HWQXH3jyPrTgzhRlWADldE4Nhs991c=
+			u/5Pp/Ykx1ur2jYl9+ZmvjXLKbczr39/vezJW1PA2cA=
 			</data>
 		</dict>
 	</dict>

@@ -29,6 +29,7 @@ FOUNDATION_EXPORT NSString * const kPWActiveApplicationBaseUrlKey;
 
 @property (copy) NSString *appName;
 
+/// This device's push token; a token stored under another HWID (restored from another device's backup) reads as nil.
 @property (copy, nullable) NSString *pushToken;
 
 @property (copy, nullable) NSString *voipPushToken;
@@ -36,6 +37,12 @@ FOUNDATION_EXPORT NSString * const kPWActiveApplicationBaseUrlKey;
 @property (copy, nullable) NSString *pushTvToken;
 
 @property (copy) NSString *userId;
+
+/// YES while the user ID is the HWID default; the user ID then follows HWID changes.
+@property (nonatomic, readonly) BOOL usesDefaultUserId;
+
+/// Returns the user ID to the HWID default of a fresh install and drops the stored custom user ID.
+- (void)resetUserIdToHwid;
 
 @property (copy, nullable) NSDate *lastRegTime;
 
@@ -78,6 +85,16 @@ FOUNDATION_EXPORT NSString * const kPWActiveApplicationBaseUrlKey;
 @property (nonatomic) BOOL isAutoDeviceTokenRegistrationEnabled;
 
 @property (copy) NSString *language;
+
+/// The locale to send: the manual override when one is stored, otherwise the device's own.
+- (nullable NSString *)locale;
+
+/// The stored manual locale override, or nil when none is set.
+- (nullable NSString *)manualLocale;
+
+/// Stores the manual locale override (nil removes it). A value that actually changes goes to the server
+/// with registerDevice right away, unless collecting the device locale is disabled.
+- (void)setLocale:(nullable NSString *)locale;
 
 @property (copy) NSDictionary *customTags;
 

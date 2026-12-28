@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/PWInbox.h</key>
 		<data>
-		wBSRzNx0W3EKiFZoGVsP9Vsrgms=
+		MGFXqFdJdfyo+e3A4lQ2nn6OZ1w=
 		</data>
 		<key>Headers/PWMessaging.h</key>
 		<data>
@@ -18,63 +18,63 @@
 		</data>
 		<key>Headers/PushNotificationManager.h</key>
 		<data>
-		GhhlI1J0iSGjMHMBKRdOMQjvkv0=
+		CIsJZE4lQraMVQooTc6fAyozraA=
 		</data>
 		<key>Headers/PushwooshFramework-Swift.h</key>
 		<data>
-		u+ftWtYfw0H4/zJjgd7WXFcJp/8=
+		DK2+remydHDaEnRIZY3qlwJkDQM=
 		</data>
 		<key>Headers/PushwooshFramework.h</key>
 		<data>
-		x1KuDe7EPdLyf1DoyFUWMUwSbSE=
+		SyRwG9CO7ys8tJYuSPT29svt91M=
 		</data>
 		<key>Headers/PushwooshNotificationServiceExtension.h</key>
 		<data>
-		kfA/rmcs71GN1+iJ0ur0ttB2meY=
+		FEmit4h0ggyAwqZzKnviKcXUxqc=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		M0mnLxXU8H27ZXgQz61wlx/Y468=
+		dyQoeyaD8xE+vsc1dD1KGU037gU=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		tZhPfdIKPhp0OWAwR3QpFIqaeyM=
+		CckjmdlsxbtDMSSA7WKaOBvYRiI=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		5Hzq8/dgPsDggswNuWs30NYm1+g=
+		bEz2ZS/c5LNeitOxIAPuEAAUepA=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		nqGzlegQ76xDMjAgOmOcyjdRgOE=
+		1uj54TBS86u4KL1u9UGG/lS6Hi4=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		5Hzq8/dgPsDggswNuWs30NYm1+g=
+		bEz2ZS/c5LNeitOxIAPuEAAUepA=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		DIfWKulhtRvD2fL8V6zJl1DfybI=
+		zbSrianiwDYdfWFlzQnnLjKia/8=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		tZhPfdIKPhp0OWAwR3QpFIqaeyM=
+		CckjmdlsxbtDMSSA7WKaOBvYRiI=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ReZoJd8CXM0pOQvsAxDGfpgva20=
+		LCp5EbDx9GUSptcKc8cNf2F6vRE=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		pQtMDxqK2e/Agv7F6akkWnyCaWU=
+		+1wvzyiJ0oS/OUL3f3iUsj4BDCs=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ReZoJd8CXM0pOQvsAxDGfpgva20=
+		LCp5EbDx9GUSptcKc8cNf2F6vRE=
 		</data>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		tK4BywcAdoTrzRDdh7U4XX4oj3U=
+		ql6B4tiEbJF5K5P4tP5jFRk15p8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -91,7 +91,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UtXrUeuEKY4oCn1rgnLFNBjofPt0qRx2MVk9YR3HsEg=
+			/7H6k3jEvW0Oer9sHFZKlfpZQhxByqPXZlwkh1NO4Ho=
 			</data>
 		</dict>
 		<key>Headers/PWMessaging.h</key>
@@ -112,98 +112,98 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zShtf92vPxfcK5fLFNyQfaPe7Usid7PGLYGvIVz+rts=
+			xAL9R8FQyOaxrs5MabbyqHbsWFKZsr29ELLNmEcoWVg=
 			</data>
 		</dict>
 		<key>Headers/PushwooshFramework-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ARG5SrE6M6hmLFRMmPX3MTqnlFFpMEMK0y5ZyXirmG0=
+			D95NsApEmjLUjcDRioQ7fYLAY22UoVVDhA1DxqPaYqE=
 			</data>
 		</dict>
 		<key>Headers/PushwooshFramework.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7eIhwEzKDFrbE0DJhMQl+2+7OyxPE3F578CjlB7/a7c=
+			zEfbh+lNih6vyiujZhf2jAas0Z8BG6nE1Y6Ky7go45Y=
 			</data>
 		</dict>
 		<key>Headers/PushwooshNotificationServiceExtension.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mv1fy9G+ad4Vi7bi38Adm8iTvOKxrVW7xZVl7cqW33M=
+			17rYea5gVUq5OhNHRRU06vTQMYYj5Uf2ZYXaD8xfkGk=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PnbopCrtWzLuNz+3R0Xi1DQH+xLEDJQ9n+MKo254zPo=
+			Gr5T99y7nz37qF0dzbsyiAfqLPrNeMtzEtHk4uFfJS4=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JuN/LRq0a9yOWPOg5AVV881wYLm5nr3XSjop/iWH3AE=
+			lEKVj05xtpmZ8a1P8Dy/XxH1lzwa/JNkaHzCiHiqObM=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tHQ93eOBYyulZZ1xsrBcGxDKZ1XgjiGdcjAnnbjvKJY=
+			jJ38HoZT8IxP1H7SPs2aquHsitdrTp3JuCoz2c/09gI=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JuN/LRq0a9yOWPOg5AVV881wYLm5nr3XSjop/iWH3AE=
+			lEKVj05xtpmZ8a1P8Dy/XxH1lzwa/JNkaHzCiHiqObM=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8e2dx1M8QCxDNQN1gcTRmOIjEFAEoGiKxzXWydnAzHE=
+			936Uny9lLNF/G7lyB2kMCgQmyRAughLQjR7EedcW8K4=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PnbopCrtWzLuNz+3R0Xi1DQH+xLEDJQ9n+MKo254zPo=
+			Gr5T99y7nz37qF0dzbsyiAfqLPrNeMtzEtHk4uFfJS4=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			H6dRd1EjrLthFLUeebId7LjaJma1NsyVBmIxqfXerRI=
+			nkZW+r0jTOXjVh2KyATSLHGLI/6RYfDMoU0deSzuUcY=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DynJ2w4l8d2xKicFYgJat97HnHCgo2K0kx4KFROCTq4=
+			owJIFGvz5kYohxDehvG7AytSgN8yr2iC0KwTQwCfvBo=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			H6dRd1EjrLthFLUeebId7LjaJma1NsyVBmIxqfXerRI=
+			nkZW+r0jTOXjVh2KyATSLHGLI/6RYfDMoU0deSzuUcY=
 			</data>
 		</dict>
 		<key>Modules/PushwooshFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jvsbVqPUNQLfNfoDm/PbVTWeRbU6w//7B/wHiOQzgj0=
+			8CDRn9rDlJXlZXa/EbBWy8dBW26LwmzGLf7S3IXpSm8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

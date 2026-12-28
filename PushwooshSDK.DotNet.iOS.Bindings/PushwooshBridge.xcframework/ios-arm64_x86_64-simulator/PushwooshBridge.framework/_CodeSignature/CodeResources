@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/PushwooshBridge-Swift.h</key>
 		<data>
-		E/9XxjpyUbbb8MDmygexJQcgFcM=
+		n3adEb0PssmJF75YzI2/nbwmDjM=
 		</data>
 		<key>Headers/PushwooshBridge.h</key>
 		<data>
@@ -14,47 +14,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		XHtTbgBPg/rzdq/+2a+AUfyfZQs=
+		OhXuV/0x3l12Ua84fO6Sf1HP1QQ=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		BOE0501/ukTFyMvRjNUs+qJBp54=
+		WkoGa1AS5VM+TqnsOQDIYC4GIko=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		zmlO02pkdVBi1sZ14YJNrINDveE=
+		vp7noRY7QnjXEwsCtp+bM61uRHA=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		mojtpGm8DDGdlH4F4eKuOq+/Nj0=
+		7mg0iFgm/e8bWm5xYjwpgvyTwMg=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		zmlO02pkdVBi1sZ14YJNrINDveE=
+		vp7noRY7QnjXEwsCtp+bM61uRHA=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		5EZwPsaaMHro5NFt+8pdGnkBNQg=
+		I7s7CIYGvyKSHf7fVKhHl0kX8HE=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		BOE0501/ukTFyMvRjNUs+qJBp54=
+		WkoGa1AS5VM+TqnsOQDIYC4GIko=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		q4glkh7SXpxyez5Gapnx/ntqlYg=
+		VPoqGtgP8cQg1PPY/7PIp+cpw4E=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		SYuw1hmC4shqwBBUWS+xFUByHuw=
+		xP26uEzUp3rGOSOOpH+Z8vHUawE=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		q4glkh7SXpxyez5Gapnx/ntqlYg=
+		VPoqGtgP8cQg1PPY/7PIp+cpw4E=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		epTqAQ8ZlddZqxK460T9PR4HQv4=
+		fjP/WzYIjwsGm6tbiX8UBFIh3y8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -71,7 +71,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9kRAo6sYZRXbI2B3T5zHU1u1oqVDDBLo8gwTfGNyabA=
+			jgdjNFLKZZEMGhH4UJf/5q9560/P1oxNIMzKUs4Lh3A=
 			</data>
 		</dict>
 		<key>Headers/PushwooshBridge.h</key>
@@ -85,70 +85,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UoA5kKlGUtWVbg109sZ/o8Phra7dqeucZblPaRHFFpA=
+			HMHR0j1QeVNeXjxyDiIKaltojjeuMPyAnJ6IX6gtGRE=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			g/o1T8+ecbAnIBBDoP3yrL72b4muPrfxz4Moav3WwHE=
+			TvYyeH+msqWTdWBITxe+mlG3eV03ggzZ4nv6EDY/tXs=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			geV49cfhAHD6nPoA5QrJUcrB5vPqL/QU84/3Xkm4mcY=
+			NUKqM0+m/Wt52nMqwBxXijqyP5HiHrL5IotbBD7WZ88=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			g/o1T8+ecbAnIBBDoP3yrL72b4muPrfxz4Moav3WwHE=
+			TvYyeH+msqWTdWBITxe+mlG3eV03ggzZ4nv6EDY/tXs=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8BNNyl2sbcrlPxBp5Eh/4v1DzFHD+QW5cvfROC30l2Y=
+			sZx290fXXpy82BjFlKlxlbId8ptldB2R10GsU8ih3WU=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UoA5kKlGUtWVbg109sZ/o8Phra7dqeucZblPaRHFFpA=
+			HMHR0j1QeVNeXjxyDiIKaltojjeuMPyAnJ6IX6gtGRE=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			m7OwZVFOPMfdjRiN4APJ6DgbVdhWE12pBClUYY4LGok=
+			N1qsMp7KWRArciHmR1dKNjSygbJtcbHXlkDWxxIw+wI=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9E9o24dP1h40xwZtDClwI0qzQ8uJKjFaRzY0QIxuw5M=
+			H1IFq67YMZd9eo6j4PJAVP1VnTVgPVndQKaEKtkBHYo=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			m7OwZVFOPMfdjRiN4APJ6DgbVdhWE12pBClUYY4LGok=
+			N1qsMp7KWRArciHmR1dKNjSygbJtcbHXlkDWxxIw+wI=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QWG5LTGmwplxHIlpqRgpqTIUqtKXVU16NDMbHWNfQVc=
+			ah4O0RKAj4nGMBbx3X44QIR/7QBGH+Pt/XHfo97dWRg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/PushwooshBridge-Swift.h</key>
 		<data>
-		E/9XxjpyUbbb8MDmygexJQcgFcM=
+		Zf6cEOvoTbP8YQHG/ohq+EaMxiM=
 		</data>
 		<key>Headers/PushwooshBridge.h</key>
 		<data>
@@ -14,47 +14,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		ikaLNMqTF/eOIgdoMETDilHbUyc=
+		eDMD+ZJPyWaXrHAhWaTzX30VdZQ=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		BOE0501/ukTFyMvRjNUs+qJBp54=
+		euWKGg4qunLGmv2unLzODx+33aA=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		Ed8uZwZjmkNV6sqWhy/i4wZaXRo=
+		dCIu2xkDVVpBmriZbQKUSZz2GGo=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		Rdv27MRBcQv335xHeEKea2sviC4=
+		5SgpqZ7QG6xT6uTHRkyavDS8SfI=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		Ed8uZwZjmkNV6sqWhy/i4wZaXRo=
+		dCIu2xkDVVpBmriZbQKUSZz2GGo=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		PcBV3vt5tfe+JHbQ+qQN+NA+GFI=
+		1doSpqo/950ZxL3E/hjNXC0H9co=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		BOE0501/ukTFyMvRjNUs+qJBp54=
+		euWKGg4qunLGmv2unLzODx+33aA=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		1zoyUVUo2Z9RF/dxBFoLFBchKQc=
+		JuJgSJESV8iWWrVdni3H42u5xdw=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		hpHpVL0Gg3VYrKFUSuLELXcaMpA=
+		RTwhyaFBshG4lHflN8rKHUwsaeQ=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		1zoyUVUo2Z9RF/dxBFoLFBchKQc=
+		JuJgSJESV8iWWrVdni3H42u5xdw=
 		</data>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		SDsfEDNkVGxcnwmISVDVqwKNCO8=
+		9Q12G7AjXKJkbkTVdZCTcZamD2s=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -71,7 +71,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9kRAo6sYZRXbI2B3T5zHU1u1oqVDDBLo8gwTfGNyabA=
+			Iz4Rm6qUzzJcaZciPIEONwZ+l05gRDlXkJDGQeMd07Q=
 			</data>
 		</dict>
 		<key>Headers/PushwooshBridge.h</key>
@@ -85,70 +85,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UoA5kKlGUtWVbg109sZ/o8Phra7dqeucZblPaRHFFpA=
+			kVDqS4gLd42SbQgr+7gPkf73v0y+yPsB+eVPeljrD3A=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9a/Y+oe+S8i21hmuCQ4OR7Sdy6ljTWZ6gbXPcM55iXw=
+			cxoGMJXgoQkATDkqC5DfezyZZYEMFGWmxmxHA0iq/1E=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			O0VTPkSNd+x5V9nEiKSArenqufYf8Z4CD+EZl7VBQew=
+			tGVfgu1l3Pu1qwPgBfPSYpG8DSebXZm2IQQR2HwwYfE=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9a/Y+oe+S8i21hmuCQ4OR7Sdy6ljTWZ6gbXPcM55iXw=
+			cxoGMJXgoQkATDkqC5DfezyZZYEMFGWmxmxHA0iq/1E=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jpH0DThYEEE2WkzyJG/+xbgcjg7p3q+FjIzOvMUrHdg=
+			BLz/1cnHq5hXQCyVpgsPpOzz33OePrH4ROkP/xov1BQ=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UoA5kKlGUtWVbg109sZ/o8Phra7dqeucZblPaRHFFpA=
+			kVDqS4gLd42SbQgr+7gPkf73v0y+yPsB+eVPeljrD3A=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			75dah53dYj4wryR0W8l3cZbgdMslMLMCeOMFVKZ4e8A=
+			ZwLGAmZStTMCptYBSl4hbk04glVKGA2mO6lFjrhTu5Y=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GWV2qJboo/Bjs2hXN6IMdRTKu3hLiWtBV3nSF18jLhQ=
+			42M9FVCE8LnNZbK5AZr0BDnBKovqEWwPqMTbaI6hGow=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			75dah53dYj4wryR0W8l3cZbgdMslMLMCeOMFVKZ4e8A=
+			ZwLGAmZStTMCptYBSl4hbk04glVKGA2mO6lFjrhTu5Y=
 			</data>
 		</dict>
 		<key>Modules/PushwooshBridge.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jon51iQp//e2pG3Afd2dNemVqi+2VCttFoQihCujWes=
+			6Q1i7eavFr5RcOdo69vyNsiDGX9PdonCiKfKajVL6gA=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

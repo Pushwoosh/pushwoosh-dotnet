@@ -3,6 +3,7 @@ using Foundation;
 using ObjCRuntime;
 using UIKit;
 using UserNotifications;
+using WebKit;
 
 namespace Com.Pushwoosh.iOS
 {
@@ -203,17 +204,17 @@ namespace Com.Pushwoosh.iOS
     [BaseType(typeof(NSObject))]
     public interface PWJavaScriptInterface
     {
-        // @optional -(void)onWebViewStartLoad:(id)webView;
+        // @optional -(void)onWebViewStartLoad:(WKWebView *)webView;
         [Export("onWebViewStartLoad:")]
-        void OnWebViewStartLoad(UIWebView webView);
+        void OnWebViewStartLoad(WKWebView webView);
 
-        // @optional -(void)onWebViewFinishLoad:(id)webView;
+        // @optional -(void)onWebViewFinishLoad:(WKWebView *)webView;
         [Export("onWebViewFinishLoad:")]
-        void OnWebViewFinishLoad(UIWebView webView);
+        void OnWebViewFinishLoad(WKWebView webView);
 
-        // @optional -(void)onWebViewStartClose:(id)webView;
+        // @optional -(void)onWebViewStartClose:(WKWebView *)webView;
         [Export("onWebViewStartClose:")]
-        void OnWebViewStartClose(UIWebView webView);
+        void OnWebViewStartClose(WKWebView webView);
     }
 
     // @interface PWJavaScriptCallback : NSObject

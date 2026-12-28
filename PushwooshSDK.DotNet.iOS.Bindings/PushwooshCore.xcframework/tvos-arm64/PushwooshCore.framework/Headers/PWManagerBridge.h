@@ -53,6 +53,7 @@
 
 @property (nonatomic, weak) id delegate;
 @property (nonatomic, weak) id delegateSender;
+@property (nonatomic, weak) id messagingSender;
 @property (nonatomic, weak) id purchaseDelegate;
 @property (nonatomic, copy) NSDictionary * (^getRemoteNotificationStatusBlock)(void);
 @property (nonatomic, copy) NSString *appName;
@@ -84,6 +85,9 @@
 /// Keeps the local push token so the device can register into the new application.
 - (void)unregisterFromApplicationWithAppCode:(NSString * _Nonnull)appCode baseUrl:(NSString * _Nullable)baseUrl;
 
+/// Sends registerDevice right away with the language or locale that just changed, past the registration throttle.
+- (void)registerLanguageChange;
+
 - (BOOL)isServerCommunicationAllowed;
 - (void)startServerCommunication;
 - (void)stopServerCommunication;
@@ -112,6 +116,7 @@
 
 - (void)setUserId:(NSString *)userId;
 - (void)setUserId:(NSString *)userId completion:(void (^)(NSError *error))completion;
+- (void)resetUserIdWithCompletion:(void (^_Nullable)(NSError *_Nullable error))completion;
 - (void)setEmails:(NSArray *)emails;
 - (void)setEmails:(NSArray *)emails completion:(void (^)(NSError *error))completion;
 - (void)setUser:(NSString *)userId emails:(NSArray *)emails;
